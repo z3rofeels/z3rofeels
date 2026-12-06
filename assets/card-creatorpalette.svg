@@ -12,22 +12,22 @@
   <!-- Repo Icon + Title -->
   <path d="M22 25.5C22 24.6716 22.6716 24 23.5 24H34.5C35.3284 24 36 24.6716 36 25.5V37.5C36 38.3284 35.3284 39 34.5 39H23.5C22.6716 39 22 38.3284 22 37.5V25.5Z" stroke="#facc15" stroke-width="1.4"/>
   <line x1="25.5" y1="24" x2="25.5" y2="39" stroke="#facc15" stroke-width="1.4"/>
-  <text x="45" y="36" fill="#4ade80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15.5" font-weight="700">comfyui-creatorpalette</text>
+  <text x="45" y="36" fill="#4ade80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="700">ComfyUI-H3-Creator-Palette</text>
 
   <!-- Tag Pill -->
-  <rect x="339" y="21" width="56" height="20" rx="10" fill="#13221c" stroke="#4ade80" stroke-opacity="0.35"/>
-  <text x="367" y="34.5" text-anchor="middle" fill="#4ade80" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">NODES</text>
+  <rect x="331" y="21" width="64" height="20" rx="10" fill="#13221c" stroke="#4ade80" stroke-opacity="0.35"/>
+  <text x="363" y="34.5" text-anchor="middle" fill="#4ade80" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">H3 SUITE</text>
 
   <!-- Description -->
-  <text x="22" y="65" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Companion ComfyUI V3 node suite for combinatorial</text>
-  <text x="22" y="83" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">prompting, weight control &amp; workflow ergonomics.</text>
+  <text x="22" y="65" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Custom ComfyUI V3 companion node suite tailored for</text>
+  <text x="22" y="83" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Minimax H3 workflows &amp; modular prompting.</text>
 
   <!-- Footer Metadata -->
   <circle cx="27" cy="111" r="4.5" fill="#4ade80"/>
-  <text x="38" y="115" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">Python</text>
+  <text x="38" y="115" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">Python / JavaScript</text>
 
-  <circle cx="105" cy="111" r="4.5" fill="#facc15"/>
-  <text x="116" y="115" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11.5">ComfyUI V3</text>
+  <circle cx="186" cy="111" r="4.5" fill="#facc15"/>
+  <text x="197" y="115" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11.5">ComfyUI V3</text>
 
   <text x="395" y="115" text-anchor="end" fill="#facc15" font-family="ui-monospace, monospace" font-size="11.5">Open Source ↗</text>
 </svg>
