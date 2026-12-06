@@ -1,0 +1,14 @@
+# macOS & Windows OS junk
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
+
+# Editors 
+.vscode/
+.idea/
+.antigravity/
+*.swp
+*.swo
