@@ -23,14 +23,15 @@
 ### Featured Projects
 
 <div align="center">
-  <a href="https://github.com/z3rofeels/comfyui-promptpalette">
-    <img src="./assets/card-promptpalette.svg" alt="comfyui-promptpalette" width="49%" />
+  <a href="https://github.com/z3rofeels/Prompt-Palette">
+    <img src="./assets/card-promptpalette.svg" alt="Prompt Palette" width="49%" />
   </a>
   &nbsp;
-  <a href="https://github.com/z3rofeels/comfyui-creatorpalette">
-    <img src="./assets/card-creatorpalette.svg" alt="comfyui-creatorpalette" width="49%" />
+  <a href="https://github.com/z3rofeels/ComfyUI-H3-Creator-Palette">
+    <img src="./assets/card-creatorpalette.svg" alt="ComfyUI-H3-Creator-Palette" width="49%" />
   </a>
 </div>
+
 
 <br>
 
